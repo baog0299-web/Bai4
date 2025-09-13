@@ -1,0 +1,15 @@
+button{
+    background-color: #f6f6f6;
+    border-radius: 8px;
+    border:0;
+    width: 45px;
+    height:45px;
+    color: black;
+    font: 18px;
+}
+.item3,button:hover{
+    background-color: #2F57EF;
+    color:#f6f6f6;
+    border-color:#2F57EF;
+
+}
